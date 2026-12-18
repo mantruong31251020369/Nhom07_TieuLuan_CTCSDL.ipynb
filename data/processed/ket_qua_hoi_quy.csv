@@ -1,0 +1,3 @@
+Mô hình,MAE,RMSE,R²
+Linear Regression,11533.23,15901.6,0.14
+Random Forest,14045.79,19082.99,-0.238

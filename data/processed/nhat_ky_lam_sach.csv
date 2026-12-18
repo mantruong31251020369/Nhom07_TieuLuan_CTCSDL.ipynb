@@ -1,0 +1,8 @@
+﻿Bước,Thao tác,Lý do,Trước,Sau
+1,Xoá dòng trùng,Một giao dịch bị ghi 2 lần,2700,2695
+2,"Bỏ cột ORG Name, UIS TYPE","ORG Name trống 100%, UIS TYPE chỉ có 1 giá trị",2695,2695
+3,Tách giao dịch trả hàng (CM) ra bảng riêng,"Trả hàng có số lượng và tiền âm, không phải giao dịch bán",2695,2575
+4,Tách hàng tặng kèm (tổng tiền dưới 1 SAR),"Hàng tặng giá 0,01 SAR hoặc giảm 99-100%, không tạo doanh thu",2575,2201
+5,Đổi dấu cột Discount Amount,"Tiền giảm giá đang lưu số âm, đổi thành số dương cho dễ đọc",2201,2201
+6,Đánh dấu ngoại lai bằng IQR (cột ngoai_lai),"Giao dịch giá trị cao là giao dịch thật (máy lạnh, điện thoại, mua nhiều) nên giữ lại",2201,2201
+7,"Ghép thời tiết theo ngày (merge, how='left')","Thêm nhiệt độ, mưa, gió cho từng giao dịch",2201,2201
